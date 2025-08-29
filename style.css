@@ -1,0 +1,13 @@
+body{
+    background-color:lightgrey;
+    max-width: auto;
+    text-align: center;
+}
+h1{
+    font-family: sans-serif;
+}
+img:hover{
+    background-color: aliceblue;
+    box-shadow: 3px 5px 12px black;
+
+}
